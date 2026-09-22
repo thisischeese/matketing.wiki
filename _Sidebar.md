@@ -1,51 +1,43 @@
-# 🐿️ MATKETING
+## 🏠 프로젝트 소개
 
-**맡겨주세요, 마케팅**  
-5060 소상공인을 위한  
-AI SNS Marketing Assistant
-
----
-
-### 🏠 Overview
-
-- [[Home]]
-- [[Service Overview]]
-- [[User Flow]]
-- [[Key Features]]
+- [[홈]]
+- [[서비스 소개]]
+- [[사용자 흐름]]
+- [[핵심 기능]]
 
 ---
 
-### 🤖 AI
+## 🤖 AI 시스템
 
-- [[AI Architecture]]
-- [[Conversation Agent]]
-- [[Best Shot Selection]]
-- [[Image Enhancement Pipeline]]
-
----
-
-### ⚙️ Engineering
-
-- [[System Architecture]]
-- [[Infrastructure & Deployment]]
-- [[External APIs]]
+- [[AI 아키텍처]]
+  - [[대화형 AI Agent]]
+  - [[베스트 샷 선정]]
+  - [[이미지 보정 파이프라인]]
 
 ---
 
-### 📊 Evaluation
+## 🏗️ 시스템 개발
 
-- [[Performance & Evaluation]]
-- [[Technical Challenges]]
-- [[Demo]]
-
----
-
-### 👥 Project
-
-- [[Team & Contributions]]
+- [[시스템 아키텍처]]
+- [[인프라 및 배포]]
+- [[외부 API 연동]]
 
 ---
 
-### 🔗 Links
+## 🧪 실험 및 평가
 
-- [GitHub Repository](https://github.com/thisischeese/matketing)
+- [[성능 평가]]
+- [[기술적 문제 해결]]
+
+---
+
+## 🎬 결과
+
+- [[서비스 시연]]
+- [[팀 구성 및 역할]]
+
+---
+
+## 🔗 저장소
+
+[GitHub Repository](https://github.com/thisischeese/matketing)
